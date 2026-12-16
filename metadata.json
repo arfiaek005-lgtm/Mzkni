@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "Premium Glass Music Player and Intelligent Audio Enhancement",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
